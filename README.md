@@ -31,3 +31,5 @@ deep link. A local server that differs from the shipped router can give differen
 ```sh
 python -m unittest discover -s tests -v
 ```
+
+[Reproduce the failure in a built Vite preview](docs/vite-smoke.md).
